@@ -1,62 +1,35 @@
-# Penetration Testing & Vulnerability Assessment Lab
+# Penetration Testing & Vulnerability Assessment
 
-## Overview
-This project demonstrates a complete black-box penetration testing assessment conducted within a controlled lab environment using the Metasploitable2 vulnerable virtual machine.
+## 🔍 Project Overview
+This project is a black-box penetration testing assessment performed on a vulnerable Linux-based system (Metasploitable2) in a controlled lab environment.
 
-The assessment followed the Penetration Testing Execution Standard (PTES) methodology and included:
+## 🎯 Objectives
+- Perform reconnaissance and service enumeration
+- Identify vulnerabilities using scanning tools
+- Exploit critical vulnerabilities in a controlled environment
+- Analyze post-exploitation impact
+- Provide security recommendations
 
-- Reconnaissance
-- Vulnerability Assessment
-- Exploitation
-- Post-Exploitation Analysis
-- Security Recommendations
+## 🧪 Methodology
+- PTES (Penetration Testing Execution Standard)
+- Black-box testing approach
 
----
-
-## Objectives
-- Identify exposed services and open ports
-- Analyse vulnerabilities in outdated services
-- Validate vulnerabilities through controlled exploitation
-- Assess security risks and system impact
-- Recommend mitigation strategies
-
----
-
-## Tools & Technologies
+## 🛠 Tools Used
 - Kali Linux
 - Nmap
-- Netdiscover
 - Metasploit Framework
 - Nessus / OpenVAS
-- Linux Networking
+- Netdiscover
 
----
+## 💥 Key Findings
+- VSFTPD 2.3.4 backdoor (Critical)
+- Samba remote command execution
+- OpenSSH vulnerabilities
+- Apache misconfiguration
+- BIND DNS vulnerabilities
 
-## Key Vulnerabilities Identified
-- VSFTPD 2.3.4 Backdoor (CVE-2011-2523)
-- Samba usermap_script RCE
-- UnrealIRCd Backdoor (CVE-2010-2075)
-- OpenSSH Vulnerabilities
-- Apache Misconfigurations
-- BIND DNS Vulnerabilities
+## 📊 Outcome
+Demonstrated full system compromise in a lab environment and provided mitigation strategies.
 
----
-
-## Key Skills Demonstrated
-- Penetration Testing
-- Vulnerability Assessment
-- Ethical Hacking
-- Exploit Validation
-- Network Security
-- Risk Analysis
-- Security Reporting
-
----
-
-## Ethical Disclaimer
-This project was conducted strictly within an isolated lab environment for educational and ethical purposes only. No real-world systems were targeted.
-
----
-
-## Report
-The complete penetration testing report is included in this repository.
+## ⚠️ Disclaimer
+This project was conducted in a controlled environment for educational purposes only.
